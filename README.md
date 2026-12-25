@@ -1,6 +1,6 @@
 # Ayhan Onder
 
-High school student in Kosovo with practical experience in game development, programming, digital content creation and educational projects. I work independently, learn by building, and have studied and volunteered in different linguistic and cultural environments.
+High school student in Kosovo with practical experience in game development, programming, digital content creation and educational projects. I work mostly independently, learn by building, and have studied and volunteered in different linguistic and cultural environments.
 
 I want to study **Digital Industrial Engineering**, applying digital technologies to engineering and industrial processes.
 
