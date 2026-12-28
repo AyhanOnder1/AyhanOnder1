@@ -12,7 +12,7 @@ I want to study **Digital Industrial Engineering**, applying digital technologie
 
 - Snake game with puzzle elements: catch a moving golden key before the timer runs out
 - The key behaves differently in each of the three levels
-- Developed independently in Godot with GDScript, as my second complete puzzle game
+- Developed mostly independently in Godot with GDScript, as my second complete puzzle game
 - [Play the game](https://ayhanonder.itch.io/serpent) · [View the code](https://github.com/AyhanOnder1/serpent)
 
 ### Maze Escape (2025)
@@ -20,7 +20,7 @@ I want to study **Digital Industrial Engineering**, applying digital technologie
 **1st place, Game Development & Design, ASEF Albania 2025**
 
 - 2D puzzle game with three timed mazes: find the key and reach the exit
-- Designed and developed independently in Godot with GDScript
+- Designed and developed mostly independently in Godot with GDScript
 - Solved technical problems through self-directed learning, online tutorials and occasional AI assistance
 - [Play the game](https://ayhanonder.itch.io/maze-escape) · [View the code](https://github.com/AyhanOnder1/maze-escape)
 
