@@ -35,6 +35,10 @@ I want to study **Digital Industrial Engineering**, applying digital technologie
 - **Electroscope:** built a device that detects whether an object carries an electric charge
 - **Capacitor:** explored how electric charge is stored
 
+### C++ practice (2024)
+
+- **C++ - Minor Projects:** six small console programs from when I was learning the basics, such as a calculator and a hypotenuse finder. [View the code](https://github.com/AyhanOnder1/cpp-minor-projects)
+
 ## Awards and achievements
 
 | Year | Result | Competition |
